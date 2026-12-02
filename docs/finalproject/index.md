@@ -75,7 +75,7 @@ To test the critical features of my design, I chose to model a single box and pa
 
 **Model Visuals**
 
-For this test, I am testing the functionality of the clearance I used in the past SLA sliding fit assignment. I used the clearance .0198in in areas of interference between parts exclusively on the panel. I reasoned this would make it easier to adjust dimensions if needed. I found the clearance to be too small in the end and the panel difficult to remove. For the knob, the test print will reveal the level of supports necessary for the design and the surface damage done. I was unhappy with the jagged edges over the surface where user interaction is meant to take place, and will adjust the orientation to compensate in the future
+For this test, I am testing the functionality of the clearance I used in the past SLA sliding fit assignment. I used the clearance .0198in in areas of interference between parts exclusively on the panel. I reasoned this would make it easier to adjust dimensions if needed. I found the clearance to be too small in the end and the panel difficult to remove. For the knob, the test print will reveal the level of supports necessary for the design and the surface damage done. I was unhappy with the jagged edges over the surface where user interaction is meant to take place, and will adjust the orientation to compensate in the future.
 
 **Test Print Visuals**
 
@@ -83,8 +83,51 @@ For this test, I am testing the functionality of the clearance I used in the pas
 ### Video Presentation
 
 ### Presentation
-<img src="FinalFeedback1.jpg" alt="Description" width="50%">   
-<img src="FinalFeedback2.jpg" alt="Description" width="50%">   
 
 
 ## Part 2
+### Refinement
+
+**Feedback from Classmates**
+
+<img src="FinalFeedback1.jpg" alt="Description" width="50%">   
+<img src="FinalFeedback2.jpg" alt="Description" width="50%">   
+
+**Personal Reflection**
+
+1. What was the single most valuable piece of feedback you received?
+The most valuable piece of feedback I received was regarding user safety. Although I had considered that the material would be unchangeably unsafe for true usage, the physical design could be improved to limit hazards like sharp edges.
+
+2. What is one design change you will make for the next iteration?
+I will consider what areas of the design are available to for contact and what can be done to improve the safety there. Additionally, I will scale the panel and box up to fit the true design intention.
+
+3. What is one feature you need to test or validate for the next itteration?
+I need the full sized box and panel with the working knobs to test if the sliding mechanism works as intended.
+
+4. Which part of the Spiral Design Process will guide your next step (planning, risk analysis, engineering, evaluation)? Why?
+Planning and risk analysis are the focus of my next step as my first design involved the primary evaluation and engineering needed for this design. Now that it has been determined the functional concepts work, my focus is planning on allowing them to work together well.
+
+Outside of the feedback given from classmates, I noticed a few details would improve the design as well. The first of which are symbols across the parts which indicate the intended assembly. I plan to use arrows to do this. Additionally, I noticed the panel was most difficult to move at the corners which exist within the T-Shaped sliding fit. For that reason, in the iterated design I have decided to replace it with a curve to reduce the contact area, and therefore, the force needed to move the panel. Lastly, I noticed some parts could be made thinner to reduce the overall mass and manufacturing time.
+
+**CAD Visuals**
+_Below, the concept is scaled up and the knobs are made thinner. Arrow indicators are added to the panel and knob for user clarity and fillets are added around all parts to improve safety. Additionally, the sliding fit clearance is raised to 'insert.'_
+
+#### Printing Process of Panel and Box
+
+I chose to keep my manufacturing arrangement of using FDM for the box and panel and SLA for the knobs.
+
+In orienting the box, my primary concern was choosing an orientation which would fit the design. Infill density and wall thickness are lowered to reduce the overall print time of the part. Although this reduced print time significantly, I had difficulty continuing to reduce that time through revising the support structures. In the end, I accepted the default supports and set the part to print using organic supports.  The panel was set to print as well using nearly the exact same settings and supports.
+
+**Final Box and Panel Print Settings**
+
+I had concerns that the filament loaded into the Prusa Core One would not be enough for the part and came early the next morning to find that was true. I reloaded the machine using the same PLA material. This is where I found issues to begin in my print. I watched the print for around twenty minutes or so before leaving it to finish. I returned shortly after the expected print time finished, and a failed print which stopped just before the final wall, stating the material was incorrect. I'm unsure if the filament was changed once I had left, or if there is another reason for this failure, but it was clear from the appearance of the last printed surface that printing could not resume. The panel, however, printed sucessfully.
+
+**Final Box Print Fail and Sucessful Panel**
+
+To accommodate to this issue quickly, I designed and printed a panel which fits in the gap, closing the box off. Although this successfully closes the box, it does not allow the panel to sit properly for the knobs. In other words, it can only be used with two compartments rather than three, but is a successful design.
+
+**Wall Print and Box**
+
+#### Printing Process of Knobs
+
+
