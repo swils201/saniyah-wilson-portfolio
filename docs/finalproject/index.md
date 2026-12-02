@@ -71,15 +71,20 @@ In this concept development process, I decided I would use FDM to print the box 
 
 ### Testing Critical Features
 
-To test the critical features of my design, I chose to model a single box and panel with the T-Shaped sliding fit to test the sliding clearance and a knob to test the orientation and shrinkage of the complex part. As these parts are prototypes, I chose to translate the concept directly into CAD design. Unfortunately, in redesigning the box feature down the line, I overwrote the file and was unable to collect pictures of the model. Below are the panel and knob feature designs. 
+To test the critical features of my design, I chose to model a single box and panel with the T-Shaped sliding fit to test the sliding clearance and a knob to test the orientation and shrinkage of the complex part. As these parts are prototypes, I chose to translate the concept directly into CAD design. Unfortunately, in redesigning the box feature down the line, I overwrote the file and was unable to collect pictures of the model. Below are the panel and knob feature designs, a recovered step file of the first box, and the last testing box design. There are two box designs because I had a filament related failure on the first, and redesigned a simpler model to save time. 
+
 **Model Visuals**
 
-For this test, I am testing the functionality of the clearance I used in the past SLA sliding fit assignment. I used the clearance .0198in in areas of interference between parts exclusively on the panel. I reasoned this would make it easier to adjust parts.
+For this test, I am testing the functionality of the clearance I used in the past SLA sliding fit assignment. I used the clearance .0198in in areas of interference between parts exclusively on the panel. I reasoned this would make it easier to adjust dimensions if needed. I found the clearance to be too small in the end and the panel difficult to remove. For the knob, the test print will reveal the level of supports necessary for the design and the surface damage done. I was unhappy with the jagged edges over the surface where user interaction is meant to take place, and will adjust the orientation to compensate in the future
 
+**Test Print Visuals**
 
 
 ### Video Presentation
 
 ### Presentation
+<img src="FinalFeedback1.jpg" alt="Description" width="50%">   
+<img src="FinalFeedback2.jpg" alt="Description" width="50%">   
+
 
 ## Part 2
