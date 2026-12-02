@@ -107,10 +107,10 @@ I need the full sized box and panel with the working knobs to test if the slidin
 4. Which part of the Spiral Design Process will guide your next step (planning, risk analysis, engineering, evaluation)? Why?
 Planning and risk analysis are the focus of my next step as my first design involved the primary evaluation and engineering needed for this design. Now that it has been determined the functional concepts work, my focus is planning on allowing them to work together well.
 
-Outside of the feedback given from classmates, I noticed a few details would improve the design as well. The first of which are symbols across the parts which indicate the intended assembly. I plan to use arrows to do this. Additionally, I noticed the panel was most difficult to move at the corners which exist within the T-Shaped sliding fit. For that reason, in the iterated design I have decided to replace it with a curve to reduce the contact area, and therefore, the force needed to move the panel. Lastly, I noticed some parts could be made thinner to reduce the overall mass and manufacturing time.
+Outside of the feedback given from classmates, I noticed a few details would improve the design as well. The first of which are symbols across the parts which indicate the intended assembly. I plan to use arrows to do this. Additionally, I noticed the panel was most difficult to move at the corners which exist within the T-Shaped sliding fit. For that reason, in the iterated design I have decided to replace it with a curve to reduce the contact area, and therefore, the force needed to move the panel. I've chosen to simplify  the design and number of loose parts as well by making the three panels one single part. Lastly, I noticed some parts could be made thinner to reduce the overall mass and manufacturing time.
 
 **CAD Visuals**
-_Below, the concept is scaled up and the knobs are made thinner. Arrow indicators are added to the panel and knob for user clarity and fillets are added around all parts to improve safety. Additionally, the sliding fit clearance is raised to 'insert.'_
+_Below, the concept is scaled up and the knobs are made thinner. Arrow indicators are added to the panel and knob for user clarity and fillets are added around all parts to improve safety. Additionally, the sliding fit clearance is raised to 'insert.' When showing this model to classmate Jack Welch, he mentioned it would be useful to have a lip to remove the panel, and that feedback is directly implemented into the design._
 
 #### Printing Process of Panel and Box
 
@@ -130,4 +130,12 @@ To accommodate to this issue quickly, I designed and printed a panel which fits 
 
 #### Printing Process of Knobs
 
+I chose to print the knobs using Gray resin rather than the Clear resin used in the test print. Clear resin is more prone to shattering and I have thinned the part, so I would want to accommodate for that.
+
+**Print Visuals**
+_These knobs were printed at a 30 degree angle and oriented to avoid supports on surfaces which are meant for user interaction._
+
+#### Final Assembly
+
+_Instructions for the use of this design: Treats or food are put into each compartment and the panel is inserted with the arrow indicator facing up. Insert T panel at bottom of knobs into each cut in panel and turn 90 degrees. Allow dog to push knobs around, working for the food beneath._
 
