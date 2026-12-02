@@ -71,7 +71,12 @@ In this concept development process, I decided I would use FDM to print the box 
 
 ### Testing Critical Features
 
-To test the critical features of my design, I chose to model a single box and panel with the T-Shaped sliding fit to test the sliding clearance and a knob to test the orientation and shrinkage of the complex part. As these parts are prototypes, I chose to translate the concept directly into CAD design. 
+To test the critical features of my design, I chose to model a single box and panel with the T-Shaped sliding fit to test the sliding clearance and a knob to test the orientation and shrinkage of the complex part. As these parts are prototypes, I chose to translate the concept directly into CAD design. Unfortunately, in redesigning the box feature down the line, I overwrote the file and was unable to collect pictures of the model. Below are the panel and knob feature designs. 
+**Model Visuals**
+
+For this test, I am testing the functionality of the clearance I used in the past SLA sliding fit assignment. I used the clearance .0198in in areas of interference between parts exclusively on the panel. I reasoned this would make it easier to adjust parts.
+
+
 
 ### Video Presentation
 
