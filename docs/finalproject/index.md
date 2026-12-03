@@ -61,10 +61,10 @@ To begin the design process, I started sketching the main parts which I imagine 
 
 ### Concept Development
 
-**Concept Sketch:**
-
+**Concept Sketch:**  
+  
 <img src="finalprojsketch.jpg" alt="Description" width="50%">   
-
+  
 Once the concepts were determined, I assigned dimensions to the geometry, noted in the table and sketches above. Although I have decided to continue with this design, the materials available for manufacture of these parts are not safe to expose to my dog, so it is a prototype which can be continuously improved. In my opinion, it is best to be manufactured in food-grade safe plastic, but this design addresses the geometric, physical, and conceptual aspects of the problem.
 
 In this concept development process, I decided I would use FDM to print the box and panel, as they are larger parts with low detail and the knobs using SLA. SLA is best suited because of the curved geometry and small details on each part.
@@ -72,11 +72,14 @@ In this concept development process, I decided I would use FDM to print the box 
 ### Testing Critical Features
 
 To test the critical features of my design, I chose to model a single box and panel with the T-Shaped sliding fit to test the sliding clearance and a knob to test the orientation and shrinkage of the complex part. As these parts are prototypes, I chose to translate the concept directly into CAD design. Unfortunately, in redesigning the box feature down the line, I overwrote the file and was unable to collect pictures of the model. Below are the panel and knob feature designs, a recovered step file of the first box, and the last testing box design. There are two box designs because I had a filament related failure on the first, and redesigned a simpler model to save time. 
+  
+**Model Visuals**  
+  
+<img src="FP1.png" alt="Description" width="50%">  <img src="FP2.png" alt="Description" width="50%">   <img src="FP3.png" alt="Description" width="50%">   <img src="FP4.png" alt="Description" width="50%">   <img src="FP5.png" alt="Description" width="50%">   <img src="FP6.png" alt="Description" width="50%">   <img src="FP7.png" alt="Description" width="50%">   <img src="FP8.png" alt="Description" width="50%">   <img src="FP9.png" alt="Description" width="50%">   <img src="FP10.png" alt="Description" width="50%">   <img src="FP11.png" alt="Description" width="50%">   <img src="FP12.png" alt="Description" width="50%"> 
 
-**Model Visuals**
-
+  
 For this test, I am testing the functionality of the clearance I used in the past SLA sliding fit assignment. I used the clearance .0198in in areas of interference between parts exclusively on the panel. I reasoned this would make it easier to adjust dimensions if needed. I found the clearance to be too small in the end and the panel difficult to remove. For the knob, the test print will reveal the level of supports necessary for the design and the surface damage done. I was unhappy with the jagged edges over the surface where user interaction is meant to take place, and will adjust the orientation to compensate in the future.
-
+  
 **Test Print Visuals**
 
 
