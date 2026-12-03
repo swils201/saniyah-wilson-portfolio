@@ -142,7 +142,7 @@ To accommodate to this issue quickly, I designed and printed a panel which fits 
 
 I chose to print the knobs using Gray resin rather than the Clear resin used in the test print. Clear resin is more prone to shattering and I have thinned the part, so I would want to accommodate for that.
 
-**Print Visuals**
+**Print Visuals**  
 _These knobs were printed at a 30 degree angle and oriented to avoid supports on surfaces which are meant for user interaction._
 
 #### Final Assembly
