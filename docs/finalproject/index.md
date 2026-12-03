@@ -79,8 +79,11 @@ To test the critical features of my design, I chose to model a single box and pa
   
 For this test, I am testing the functionality of the clearance I used in the past SLA sliding fit assignment. I used the clearance .0198in in areas of interference between parts exclusively on the panel. I reasoned this would make it easier to adjust dimensions if needed. I found the clearance to be too small in the end and the panel difficult to remove. For the knob, the test print will reveal the level of supports necessary for the design and the surface damage done. I was unhappy with the jagged edges over the surface where user interaction is meant to take place, and will adjust the orientation to compensate in the future.
   
-**Test Print Visuals**
-
+**Test Print Visuals**  
+  
+<img src="TP1.jpeg" alt="Description" width="50%">
+<img src="TP2.jpeg" alt="Description" width="50%">
+<img src="TP3.jpeg" alt="Description" width="50%">
 
 ### Video Presentation
 
