@@ -144,7 +144,7 @@ I chose to print the knobs using Gray resin rather than the Clear resin used in 
 
 **Print Visuals**  
 _These knobs were printed at a 30 degree angle and oriented to avoid supports on surfaces which are meant for user interaction._
-
+<img src="SLA_print.png" alt="Description" width="50%">
 #### Final Assembly
 
 _Instructions for the use of this design: Treats or food are put into each compartment and the panel is inserted with the arrow indicator facing up. Insert T panel at bottom of knobs into each cut in panel and turn 90 degrees. Allow dog to push knobs around, working for the food beneath._
