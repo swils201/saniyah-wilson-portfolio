@@ -130,8 +130,12 @@ I chose to keep my manufacturing arrangement of using FDM for the box and panel 
 
 In orienting the box, my primary concern was choosing an orientation which would fit the design. Infill density and wall thickness are lowered to reduce the overall print time of the part. Although this reduced print time significantly, I had difficulty continuing to reduce that time through revising the support structures. In the end, I accepted the default supports and set the part to print using organic supports.  The panel was set to print as well using nearly the exact same settings and supports.
 
-**Final Box and Panel Print Settings**
-
+**Final Box and Panel Print Settings**  
+_Panel:_  
+<img src="PPS1.png" alt="Description" width="50%">  <img src="PPS2.png" alt="Description" width="50%">   <img src="PPS3.png" alt="Description" width="50%">       
+_Box:_  
+<img src="BPS1.png" alt="Description" width="50%">  <img src="BPS2.png" alt="Description" width="50%">   <img src="BPS3.png" alt="Description" width="50%">   <img src="BPS4.png" alt="Description" width="50%">   
+  
 I had concerns that the filament loaded into the Prusa Core One would not be enough for the part and came early the next morning to find that was true. I reloaded the machine using the same PLA material. This is where I found issues to begin in my print. I watched the print for around twenty minutes or so before leaving it to finish. I returned shortly after the expected print time finished, and a failed print which stopped just before the final wall, stating the material was incorrect. I'm unsure if the filament was changed once I had left, or if there is another reason for this failure, but it was clear from the appearance of the last printed surface that printing could not resume. The panel, however, printed sucessfully.
 
 **Final Box Print Fail and Sucessful Panel**
