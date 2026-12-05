@@ -28,7 +28,7 @@ For this assignment, I decided to model and print a small Kuchi-Kopi action figu
 I began with a simple sketch of the two parts which make up the design. Research informed my design directly surrounding the cantilever; planning the diminishing cross section, minimum dimensions, and potential resources are all pulled from resources above.
 
 **Hand Sketch**  
-<img src="L11Handsketch.jpg" alt="CAD view 1" width="50%" />
+<img src="L11handsketch.jpg" alt="CAD view 1" width="50%" />
   
 I chose to stick directly to the found information and design for H/2 diminishing height of the "cantilever beams." I chose a clearance of 0.04903in based on geometry chosen in the design sketch and these resources as well. Measurements decided upon were then input into the parameter table and the stand design was modeled.
 
