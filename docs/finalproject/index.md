@@ -136,22 +136,40 @@ _Panel:_
 _Box:_  
 <img src="BPS1.png" alt="Description" width="50%">  <img src="BPS2.png" alt="Description" width="50%">   <img src="BPS3.png" alt="Description" width="50%">   <img src="BPS4.png" alt="Description" width="50%">   
   
-I had concerns that the filament loaded into the Prusa Core One would not be enough for the part and came early the next morning to find that was true. I reloaded the machine using the same PLA material. This is where I found issues to begin in my print. I watched the print for around twenty minutes or so before leaving it to finish. I returned shortly after the expected print time finished, and a failed print which stopped just before the final wall, stating the material was incorrect. I'm unsure if the filament was changed once I had left, or if there is another reason for this failure, but it was clear from the appearance of the last printed surface that printing could not resume. The panel, however, printed sucessfully.
+I had concerns that the filament loaded into the Prusa Core One would not be enough for the part and came early the next morning to find that was true. I reloaded the machine using the same PLA material. This is where I found issues to begin in my print. I watched the print for around twenty minutes or so before leaving it to finish.  
 
-**Final Box Print Fail and Sucessful Panel**
+<img src="FAILRESTART.jpeg" alt="Description" width="50%">  
+
+I returned shortly after the expected print time finished, and a failed print which stopped just before the final wall, stating the material was incorrect. I'm unsure if the filament was changed once I had left, or if there is another reason for this failure, but it was clear from the appearance of the last printed surface that printing could not resume. The panel, however, printed sucessfully.
+
+**Final Box Print Fail and Sucessful Panel**  
+<img src="FINALPANEL.jpeg" alt="Description" width="50%">  <img src="FINALFAILURE.jpeg" alt="Description" width="50%">  <img src="FINALPANEL.jpeg" alt="Description" width="50%">  
+<img src="WALLSUPPORT.jpeg" alt="Description" width="50%">  <img src="FAILURE.jpeg" alt="Description" width="50%">  
+_Featured above are the tools used to remove supports from the final panel shown._
 
 To accommodate to this issue quickly, I designed and printed a panel which fits in the gap, closing the box off. Although this successfully closes the box, it does not allow the panel to sit properly for the knobs. In other words, it can only be used with two compartments rather than three, but is a successful design.
 
-**Wall Print and Box**
-
+**Wall Print and Box**  
+  
+<img src="FINALBOX.jpeg" alt="Description" width="50%">  <img src="BOXSUPPORT.jpeg" alt="Description" width="50%">  <img src="FINALPANEL.jpeg" alt="Description" width="50%">
+  
 #### Printing Process of Knobs
+
+<img src="KNOB1.jpeg" alt="Description" width="50%">  
 
 I chose to print the knobs using Gray resin rather than the Clear resin used in the test print. Clear resin is more prone to shattering and I have thinned the part, so I would want to accommodate for that.
 
 **Print Visuals**  
-_These knobs were printed at a 30 degree angle and oriented to avoid supports on surfaces which are meant for user interaction._
-<img src="SLA_print.png" alt="Description" width="50%">
-#### Final Assembly
+_These knobs were printed at a 30 degree angle and oriented to avoid supports on surfaces which are meant for user interaction._  
+<img src="SLA_print.png" alt="Description" width="50%">  
+<img src="KNOB2.png" alt="Description" width="50%">  <img src="KNOB3.png" alt="Description" width="50%">  <img src="KNOB4.png" alt="Description" width="50%">  <img src="KNOB5.png" alt="Description" width="50%">  
+
+### Final Assembly
 
 _Instructions for the use of this design: Treats or food are put into each compartment and the panel is inserted with the arrow indicator facing up. Insert T panel at bottom of knobs into each cut in panel and turn 90 degrees. Allow dog to push knobs around, working for the food beneath._
+  
+<img src="FINALASSEM.jpeg" alt="Description" width="50%">  
 
+### Video Presentation
+
+https://drive.google.com/file/d/14jlsPwLHTR22RImdfQlxL4UAqaY1uDb2/view?usp=sharing
